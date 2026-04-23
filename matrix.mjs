@@ -34,8 +34,9 @@ import haData from "./hadata.mjs";
 import mpdData from "./mpddata.mjs";
 import wttr from "./wttr.mjs";
 import time from "./time.mjs";
+import fifa2026 from "./fifa2026.mjs";
 
-const MODULES = [haData, mpdData, wttr, time];
+const MODULES = [haData, mpdData, wttr, time, fifa2026];
 
 const sock = dgram.createSocket("udp4");
 
