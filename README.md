@@ -13,6 +13,7 @@ Built-in example modules:
 * Lobsters RSS headlines
 * Plain text file
 * Octoprint status (new 12/2/2025)
+* FIFA 2026 countdown / in-tournament status
 
 ---
 
@@ -142,6 +143,7 @@ Typical folder contents:
 * `time.mjs` – local clock, 12-hour
 * `filedata.mjs` – scroll a local text file
 * `lobsters.mjs` – Lobsters RSS titles
+* `fifa2026.mjs` – FIFA World Cup 2026 countdown/status
 
 Module wiring is at the top of `matrix.mjs`:
 
@@ -152,6 +154,7 @@ import mpdData from "./mpddata.mjs";
 // import filedata from "./filedata.mjs";
 import wttr from "./wttr.mjs";
 import time from "./time.mjs";
+import fifa2026 from "./fifa2026.mjs";
 
 const MODULES = [
   haData,
@@ -160,6 +163,7 @@ const MODULES = [
   // filedata,
   wttr,
   time,
+  fifa2026,
 ];
 ```
 
